@@ -1,0 +1,1 @@
+// This component is deprecated. Use AppDetail directly as the home screen.
